@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --rs-canvas: #F8F8F5;
+    --rs-ivory: #F3F2EC;
+    --rs-paper: #FFFFFF;
+    --rs-forest: #244C43;
+    --rs-forest-hover: #1B3B34;
+    --rs-sage: #A9B9A6;
+    --rs-eucalyptus: #DCE6DC;
+    --rs-charcoal: #303833;
+    --rs-muted: #6C746E;
+    --rs-border: #E2E4DD;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--rs-canvas);
+    color: var(--rs-charcoal);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-serif-editorial {
+    font-family: 'DM Serif Display', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  input:not(:disabled) {
+    transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+    transition-duration: 180ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  select:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #244C43;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle architectural grid texture for medical workspace surfaces */
+.bg-clinical-grid {
+  background-image:
+    linear-gradient(to right, rgba(36, 76, 67, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 76, 67, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Clean custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F2EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #C6CEC5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9DA99C;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

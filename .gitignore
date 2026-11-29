@@ -1,0 +1,26 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.conda/
+
+# Large datasets (10+ GB APTOS / IDRiD)
+data/
+
+# Model checkpoints (ignore or track with Git LFS instead)
+*.pth
+checkpoints/
+models/checkpoints/
+
+# Frontend build & dependencies (frontend/.gitignore also covers these)
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

@@ -1,0 +1,49 @@
+rank,id_code,image_path,true_class,predicted_class,confidence
+1,c62585bd68fb,E:\Projects\retina severity detector\data\APTOS\train_images\c62585bd68fb.png,Proliferative DR,Severe,0.8652091026306152
+2,cb0cc98d7e35,E:\Projects\retina severity detector\data\APTOS\train_images\cb0cc98d7e35.png,No DR,Mild,0.828386127948761
+3,ae5d31979f19,E:\Projects\retina severity detector\data\APTOS\train_images\ae5d31979f19.png,No DR,Mild,0.8112759590148926
+4,da6389d129aa,E:\Projects\retina severity detector\data\APTOS\train_images\da6389d129aa.png,No DR,Mild,0.7832555174827576
+5,e4f12411fd85,E:\Projects\retina severity detector\data\APTOS\train_images\e4f12411fd85.png,Proliferative DR,Severe,0.7776750922203064
+6,975252e325e3,E:\Projects\retina severity detector\data\APTOS\train_images\975252e325e3.png,Moderate,Mild,0.7527993321418762
+7,3f44d749cd0b,E:\Projects\retina severity detector\data\APTOS\train_images\3f44d749cd0b.png,No DR,Mild,0.7454777359962463
+8,6c2555a9cae4,E:\Projects\retina severity detector\data\APTOS\train_images\6c2555a9cae4.png,Moderate,Mild,0.7270693182945251
+9,f5a8c6426a71,E:\Projects\retina severity detector\data\APTOS\train_images\f5a8c6426a71.png,Severe,Moderate,0.7229949831962585
+10,687759336b0d,E:\Projects\retina severity detector\data\APTOS\train_images\687759336b0d.png,Severe,Moderate,0.7222731709480286
+11,3246f07e65b4,E:\Projects\retina severity detector\data\APTOS\train_images\3246f07e65b4.png,Moderate,Mild,0.7147793769836426
+12,f762c272c522,E:\Projects\retina severity detector\data\APTOS\train_images\f762c272c522.png,Mild,Moderate,0.6801002621650696
+13,2bb063318cf1,E:\Projects\retina severity detector\data\APTOS\train_images\2bb063318cf1.png,Severe,Moderate,0.6609386205673218
+14,4f5dd7660b17,E:\Projects\retina severity detector\data\APTOS\train_images\4f5dd7660b17.png,No DR,Mild,0.6576287746429443
+15,358d2224de73,E:\Projects\retina severity detector\data\APTOS\train_images\358d2224de73.png,Mild,Moderate,0.6464278697967529
+16,fdd534271f3d,E:\Projects\retina severity detector\data\APTOS\train_images\fdd534271f3d.png,Proliferative DR,Severe,0.6223667860031128
+17,52ae917fcea4,E:\Projects\retina severity detector\data\APTOS\train_images\52ae917fcea4.png,Mild,Moderate,0.5968388915061951
+18,6e92b1c5ac8e,E:\Projects\retina severity detector\data\APTOS\train_images\6e92b1c5ac8e.png,Severe,Moderate,0.5860464572906494
+19,d15ca3469b87,E:\Projects\retina severity detector\data\APTOS\train_images\d15ca3469b87.png,Moderate,Mild,0.5800520777702332
+20,f0c0f7b5e820,E:\Projects\retina severity detector\data\APTOS\train_images\f0c0f7b5e820.png,Moderate,Proliferative DR,0.5769720673561096
+21,5cab3ef4b31c,E:\Projects\retina severity detector\data\APTOS\train_images\5cab3ef4b31c.png,Mild,Moderate,0.5497406125068665
+22,49e4b95ee2dc,E:\Projects\retina severity detector\data\APTOS\train_images\49e4b95ee2dc.png,No DR,Mild,0.5351638793945312
+23,8c0d05233238,E:\Projects\retina severity detector\data\APTOS\train_images\8c0d05233238.png,Severe,Moderate,0.5175655484199524
+24,d94e10f42861,E:\Projects\retina severity detector\data\APTOS\train_images\d94e10f42861.png,Moderate,Severe,0.5044720768928528
+25,48c49f662f7d,E:\Projects\retina severity detector\data\APTOS\train_images\48c49f662f7d.png,Moderate,Proliferative DR,0.5010328888893127
+26,cf0575534cec,E:\Projects\retina severity detector\data\APTOS\train_images\cf0575534cec.png,Mild,Moderate,0.4869330525398254
+27,1bb0ddfe753a,E:\Projects\retina severity detector\data\APTOS\train_images\1bb0ddfe753a.png,Mild,Moderate,0.4653597176074981
+28,b99794a0beed,E:\Projects\retina severity detector\data\APTOS\train_images\b99794a0beed.png,Moderate,Mild,0.455911636352539
+29,32a3eb37ff40,E:\Projects\retina severity detector\data\APTOS\train_images\32a3eb37ff40.png,Moderate,Mild,0.4539572894573211
+30,8a67f1efa315,E:\Projects\retina severity detector\data\APTOS\train_images\8a67f1efa315.png,Moderate,Mild,0.4536522030830383
+31,7b29e3783919,E:\Projects\retina severity detector\data\APTOS\train_images\7b29e3783919.png,Severe,Moderate,0.4516893327236175
+32,e65f94ad9be3,E:\Projects\retina severity detector\data\APTOS\train_images\e65f94ad9be3.png,Moderate,Mild,0.4497176110744476
+33,e9129ce55fd7,E:\Projects\retina severity detector\data\APTOS\train_images\e9129ce55fd7.png,Moderate,No DR,0.4430942833423614
+34,94a67ec0714f,E:\Projects\retina severity detector\data\APTOS\train_images\94a67ec0714f.png,Moderate,Mild,0.441264659166336
+35,ff8a0b45c789,E:\Projects\retina severity detector\data\APTOS\train_images\ff8a0b45c789.png,Proliferative DR,Moderate,0.4231792688369751
+36,e7d2c2c3b30f,E:\Projects\retina severity detector\data\APTOS\train_images\e7d2c2c3b30f.png,Proliferative DR,Moderate,0.4184887111186981
+37,d28bd830c171,E:\Projects\retina severity detector\data\APTOS\train_images\d28bd830c171.png,Moderate,Proliferative DR,0.4179277122020721
+38,9f37c98b8187,E:\Projects\retina severity detector\data\APTOS\train_images\9f37c98b8187.png,Severe,Proliferative DR,0.4047470390796661
+39,fe37f4492920,E:\Projects\retina severity detector\data\APTOS\train_images\fe37f4492920.png,Moderate,Mild,0.3943152129650116
+40,762d6e5d5068,E:\Projects\retina severity detector\data\APTOS\train_images\762d6e5d5068.png,Severe,Moderate,0.3753331899642944
+41,3c72f580d4ba,E:\Projects\retina severity detector\data\APTOS\train_images\3c72f580d4ba.png,Mild,Moderate,0.3710389733314514
+42,b7e0f95353f2,E:\Projects\retina severity detector\data\APTOS\train_images\b7e0f95353f2.png,Severe,Proliferative DR,0.3613514006137848
+43,be21d8b60e2a,E:\Projects\retina severity detector\data\APTOS\train_images\be21d8b60e2a.png,Moderate,Mild,0.3583540320396423
+44,5f70ad48a525,E:\Projects\retina severity detector\data\APTOS\train_images\5f70ad48a525.png,Moderate,Severe,0.3549208641052246
+45,95a4cc805c7b,E:\Projects\retina severity detector\data\APTOS\train_images\95a4cc805c7b.png,Mild,Moderate,0.3207550346851349
+46,6630f8675a97,E:\Projects\retina severity detector\data\APTOS\train_images\6630f8675a97.png,Proliferative DR,Mild,0.3181773424148559
+47,67f5d89da548,E:\Projects\retina severity detector\data\APTOS\train_images\67f5d89da548.png,Mild,Moderate,0.3114050626754761
+48,53704c80f0d8,E:\Projects\retina severity detector\data\APTOS\train_images\53704c80f0d8.png,Mild,Moderate,0.2872032523155212

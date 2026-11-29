@@ -1,0 +1,21 @@
+id_code,true_label,predicted_label,confidence,correct,gradcam_path
+5728b8aa98ef,0,0,0.6194289326667786,True,E:\Projects\retina severity detector\reports\gradcam\5728b8aa98ef_correct.png
+8dafa62f9322,0,0,0.5896637439727783,True,E:\Projects\retina severity detector\reports\gradcam\8dafa62f9322_correct.png
+cb02bb47fdc5,0,1,0.7919711470603943,False,E:\Projects\retina severity detector\reports\gradcam\cb02bb47fdc5_incorrect.png
+b0f8613305a3,0,1,0.6368387937545776,False,E:\Projects\retina severity detector\reports\gradcam\b0f8613305a3_incorrect.png
+a19ecd0a706e,1,1,0.7630483508110046,True,E:\Projects\retina severity detector\reports\gradcam\a19ecd0a706e_correct.png
+5090917a2676,1,1,0.4268711805343628,True,E:\Projects\retina severity detector\reports\gradcam\5090917a2676_correct.png
+4cae247d9909,1,0,0.6058142185211182,False,E:\Projects\retina severity detector\reports\gradcam\4cae247d9909_incorrect.png
+64eb5a79dfdd,1,2,0.6154739856719971,False,E:\Projects\retina severity detector\reports\gradcam\64eb5a79dfdd_incorrect.png
+c3acf47700ea,2,2,0.658198893070221,True,E:\Projects\retina severity detector\reports\gradcam\c3acf47700ea_correct.png
+1c578b72d7b3,2,2,0.6372820734977722,True,E:\Projects\retina severity detector\reports\gradcam\1c578b72d7b3_correct.png
+7102f29e052e,2,4,0.5160161256790161,False,E:\Projects\retina severity detector\reports\gradcam\7102f29e052e_incorrect.png
+c7e827fc7f41,2,3,0.46888670325279236,False,E:\Projects\retina severity detector\reports\gradcam\c7e827fc7f41_incorrect.png
+8a234d68b27e,3,3,0.8130383491516113,True,E:\Projects\retina severity detector\reports\gradcam\8a234d68b27e_correct.png
+74eee788edee,3,3,0.7020607590675354,True,E:\Projects\retina severity detector\reports\gradcam\74eee788edee_correct.png
+7e160c8b611e,3,2,0.4854535460472107,False,E:\Projects\retina severity detector\reports\gradcam\7e160c8b611e_incorrect.png
+8958a4d17b7e,3,2,0.3538877069950104,False,E:\Projects\retina severity detector\reports\gradcam\8958a4d17b7e_incorrect.png
+58b866484a05,4,4,0.5396996736526489,True,E:\Projects\retina severity detector\reports\gradcam\58b866484a05_correct.png
+08a3875063c3,4,4,0.684633195400238,True,E:\Projects\retina severity detector\reports\gradcam\08a3875063c3_correct.png
+94ef1d14597f,4,2,0.595927894115448,False,E:\Projects\retina severity detector\reports\gradcam\94ef1d14597f_incorrect.png
+fa59221cf464,4,3,0.7734506130218506,False,E:\Projects\retina severity detector\reports\gradcam\fa59221cf464_incorrect.png

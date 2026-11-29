@@ -1,0 +1,95 @@
+{
+    "checkpoint": "v2_best_model.pth",
+    "checkpoint_epoch": 14,
+    "training": {
+        "split": "train",
+        "samples": 2803,
+        "loss": 0.20539874223313756,
+        "accuracy": 0.9971459150909739,
+        "macro_f1": 0.9916961453646695,
+        "weighted_f1": 0.9971474223044814,
+        "per_class": {
+            "No DR": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 1437
+            },
+            "Mild": {
+                "precision": 0.9926470588235294,
+                "recall": 1.0,
+                "f1": 0.996309963099631,
+                "support": 270
+            },
+            "Moderate": {
+                "precision": 1.0,
+                "recall": 0.9986431478968792,
+                "f1": 0.9993211133740665,
+                "support": 737
+            },
+            "Severe": {
+                "precision": 0.9657534246575342,
+                "recall": 0.9929577464788732,
+                "f1": 0.9791666666666666,
+                "support": 142
+            },
+            "Proliferative DR": {
+                "precision": 0.9952830188679245,
+                "recall": 0.9723502304147466,
+                "f1": 0.9836829836829837,
+                "support": 217
+            }
+        }
+    },
+    "validation": {
+        "split": "validation",
+        "samples": 350,
+        "loss": 0.5322671353816986,
+        "accuracy": 0.8628571428571429,
+        "macro_f1": 0.754630672426343,
+        "weighted_f1": 0.8646825255482741,
+        "per_class": {
+            "No DR": {
+                "precision": 0.9942528735632183,
+                "recall": 0.9664804469273743,
+                "f1": 0.9801699716713881,
+                "support": 179
+            },
+            "Mild": {
+                "precision": 0.5714285714285714,
+                "recall": 0.7058823529411765,
+                "f1": 0.631578947368421,
+                "support": 34
+            },
+            "Moderate": {
+                "precision": 0.7978723404255319,
+                "recall": 0.8152173913043478,
+                "f1": 0.8064516129032258,
+                "support": 92
+            },
+            "Severe": {
+                "precision": 0.6428571428571429,
+                "recall": 0.5,
+                "f1": 0.5625,
+                "support": 18
+            },
+            "Proliferative DR": {
+                "precision": 0.8076923076923077,
+                "recall": 0.7777777777777778,
+                "f1": 0.7924528301886793,
+                "support": 27
+            }
+        }
+    },
+    "gaps": {
+        "accuracy_percentage_points": 13.428877223383108,
+        "macro_f1_percentage_points": 23.706547293832656,
+        "validation_minus_training_loss": 0.326868393148561
+    },
+    "evaluation_settings": {
+        "model_mode": "eval",
+        "training_split_augmentation": false,
+        "validation_split_augmentation": false,
+        "test_split_used": false
+    }
+}
