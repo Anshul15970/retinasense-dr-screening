@@ -1,15 +1,16 @@
-# Exclude Python ML pipeline, datasets, checkpoints, and docs from Vercel uploads
-backend/
-src/
-data/
-checkpoints/
-models/
-reports/
-notebooks/
-presentation/
-hyperparameter_tuning/
-requirements.txt
-start_retinasense.ps1
+# Exclude root Python ML pipeline, datasets, checkpoints, and docs from Vercel uploads
+# Leading '/' anchors patterns to the repo root so /frontend/src/ is NOT ignored!
+/backend/
+/src/
+/data/
+/checkpoints/
+/models/
+/reports/
+/notebooks/
+/presentation/
+/hyperparameter_tuning/
+/requirements.txt
+/start_retinasense.ps1
 *.pdf
 *.md
 *.pth
