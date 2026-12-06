@@ -1,0 +1,16 @@
+# Exclude Python ML pipeline, datasets, checkpoints, and docs from Vercel uploads
+backend/
+src/
+data/
+checkpoints/
+models/
+reports/
+notebooks/
+presentation/
+hyperparameter_tuning/
+requirements.txt
+start_retinasense.ps1
+*.pdf
+*.md
+*.pth
+__pycache__/
